@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 345" width="760" height="345" style="background:#ffffff;font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;">
+<defs>
+<marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0f172a"/></marker>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#dc2626"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#16a34a"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#d97706"/></marker>
+<marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#475569"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7c3aed"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="345" fill="#ffffff"/>
+<line x1="380" y1="22" x2="380" y2="296" stroke="#2563eb" stroke-width="2" stroke-dasharray="7,5"/>
+<rect x="334" y="14" width="92" height="22" rx="11" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+<text x="380" y="29" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">Mirror Plane</text>
+<rect x="24" y="48" width="332" height="248" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="190" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">(R)-2-Butanol</text>
+<line x1="175.2" y1="172.6" x2="179.1" y2="166.6" stroke="#475569" stroke-width="2.0"/>
+<line x1="168.3" y1="169.0" x2="173.0" y2="161.8" stroke="#475569" stroke-width="2.0"/>
+<line x1="161.5" y1="165.5" x2="167.0" y2="156.9" stroke="#475569" stroke-width="2.0"/>
+<line x1="154.6" y1="161.9" x2="161.0" y2="152.1" stroke="#475569" stroke-width="2.0"/>
+<line x1="147.7" y1="158.3" x2="155.0" y2="147.3" stroke="#475569" stroke-width="2.0"/>
+<text x="132" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">H</text>
+<circle cx="112" cy="141" r="9.5" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+<text x="112" y="144.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">4</text>
+<line x1="190" y1="178" x2="190" y2="124" stroke="#0f172a" stroke-width="2.6"/>
+<text x="190" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">OH</text>
+<circle cx="218" cy="110" r="9.5" fill="#dc2626" />
+<text x="218" y="113.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">1</text>
+<polygon points="190,178 261.9,213.6 254.1,226.4" fill="#0f172a"/>
+<text x="286" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">CH₂CH₃</text>
+<circle cx="286" cy="249" r="9.5" fill="#2563eb"/>
+<text x="286" y="252.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">2</text>
+<line x1="190" y1="178" x2="122" y2="220" stroke="#0f172a" stroke-width="2.6"/>
+<text x="102" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">CH₃</text>
+<circle cx="102" cy="249" r="9.5" fill="#d97706"/>
+<text x="102" y="252.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">3</text>
+<circle cx="190" cy="178" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="190" y="182.5" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">C*</text>
+<path d="M 214 148 A 40 40 0 1 1 156 198" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+<rect x="82" y="264" width="216" height="22" rx="6" fill="#eff6ff"/>
+<text x="190" y="279" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">1 → 2 → 3 Clockwise (R)</text>
+<rect x="404" y="48" width="332" height="248" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="570" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">(S)-2-Butanol</text>
+<line x1="580.9" y1="166.6" x2="584.8" y2="172.6" stroke="#475569" stroke-width="2.0"/>
+<line x1="587.0" y1="161.8" x2="591.7" y2="169.0" stroke="#475569" stroke-width="2.0"/>
+<line x1="593.0" y1="156.9" x2="598.5" y2="165.5" stroke="#475569" stroke-width="2.0"/>
+<line x1="599.0" y1="152.1" x2="605.4" y2="161.9" stroke="#475569" stroke-width="2.0"/>
+<line x1="605.0" y1="147.3" x2="612.3" y2="158.3" stroke="#475569" stroke-width="2.0"/>
+<text x="628" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">H</text>
+<circle cx="648" cy="141" r="9.5" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+<text x="648" y="144.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">4</text>
+<line x1="570" y1="178" x2="570" y2="124" stroke="#0f172a" stroke-width="2.6"/>
+<text x="570" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">OH</text>
+<circle cx="542" cy="110" r="9.5" fill="#dc2626" />
+<text x="542" y="113.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">1</text>
+<polygon points="570,178 505.9,226.4 498.1,213.6" fill="#0f172a"/>
+<text x="474" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">CH₂CH₃</text>
+<circle cx="474" cy="249" r="9.5" fill="#2563eb"/>
+<text x="474" y="252.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">2</text>
+<line x1="570" y1="178" x2="638" y2="220" stroke="#0f172a" stroke-width="2.6"/>
+<text x="658" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">CH₃</text>
+<circle cx="658" cy="249" r="9.5" fill="#d97706"/>
+<text x="658" y="252.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">3</text>
+<circle cx="570" cy="178" r="11" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<text x="570" y="182.5" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">C*</text>
+<path d="M 546 148 A 40 40 0 1 0 604 198" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#arr-purple)"/>
+<rect x="462" y="264" width="216" height="22" rx="6" fill="#f5f3ff"/>
+<text x="570" y="279" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">1 → 2 → 3 Counterclockwise (S)</text>
+<text x="380" y="324" text-anchor="middle" font-size="11.5" fill="#475569"><tspan font-weight="700" fill="#0f172a">CIP Priorities:</tspan>  ① –OH (O = 8)  &gt;  ② –CH₂CH₃ (C bonded to C,H,H)  &gt;  ③ –CH₃ (C bonded to H,H,H)  &gt;  ④ –H (H = 1, in back)</text>
+</svg>

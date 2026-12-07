@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 405" width="780" height="405" style="background:#ffffff;font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;">
+<defs>
+<marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0f172a"/></marker>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#dc2626"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#16a34a"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#d97706"/></marker>
+<marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#475569"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7c3aed"/></marker>
+</defs>
+<rect x="0" y="0" width="780" height="405" fill="#ffffff"/>
+<rect x="14" y="14" width="368" height="378" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="14" y="14" width="368" height="36" rx="10" fill="#2563eb"/>
+<rect x="14" y="36" width="368" height="14" fill="#2563eb"/>
+<text x="198" y="37" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Sₙ2: Concerted One-Step Backside Attack</text>
+<line x1="56" y1="74" x2="56" y2="218" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="56" y1="218" x2="356" y2="218" stroke="#0f172a" stroke-width="1.6"/>
+<text x="36" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569" transform="rotate(-90 36 148)">Free Energy (G)</text>
+<text x="206" y="234" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">Reaction Coordinate</text>
+<polyline points="68.0,164.2 70.8,164.2 73.5,164.2 76.3,164.2 79.0,164.2 81.8,164.2 84.6,164.2 87.3,164.2 90.1,164.2 92.8,164.1 95.6,164.1 98.4,164.0 101.1,163.9 103.9,163.8 106.6,163.6 109.4,163.3 112.2,163.1 114.9,162.7 117.7,162.3 120.4,161.7 123.2,161.1 126.0,160.3 128.7,159.4 131.5,158.4 134.2,157.2 137.0,155.9 139.8,154.3 142.5,152.6 145.3,150.8 148.0,148.7 150.8,146.5 153.6,144.1 156.3,141.6 159.1,138.9 161.8,136.2 164.6,133.4 167.4,130.7 170.1,127.9 172.9,125.2 175.6,122.6 178.4,120.2 181.2,118.1 183.9,116.2 186.7,114.6 189.4,113.4 192.2,112.5 195.0,112.1 197.7,112.1 200.5,112.6 203.2,113.5 206.0,114.9 208.8,116.7 211.5,118.8 214.3,121.4 217.0,124.3 219.8,127.4 222.6,130.8 225.3,134.4 228.1,138.0 230.8,141.8 233.6,145.6 236.4,149.3 239.1,153.0 241.9,156.6 244.6,160.1 247.4,163.3 250.2,166.4 252.9,169.3 255.7,172.0 258.4,174.4 261.2,176.7 264.0,178.7 266.7,180.5 269.5,182.1 272.2,183.5 275.0,184.7 277.8,185.8 280.5,186.8 283.3,187.6 286.0,188.2 288.8,188.8 291.6,189.3 294.3,189.7 297.1,190.1 299.8,190.4 302.6,190.6 305.4,190.8 308.1,191.0 310.9,191.1 313.6,191.3 316.4,191.4 319.2,191.4 321.9,191.5 324.7,191.6 327.4,191.6 330.2,191.7 333.0,191.7 335.7,191.7 338.5,191.8 341.2,191.8 344.0,191.8" fill="none" stroke="#2563eb" stroke-width="3.0"/>
+<text x="92" y="152" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">R–LG + Nu⁻</text>
+<text x="200" y="79" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">‡ Transition State</text>
+<text x="200" y="93" text-anchor="middle" font-size="9.5" fill="#dc2626">[Nu ··· C ··· LG]‡ (no intermediate)</text>
+<text x="320" y="182" text-anchor="middle" font-size="10.5" font-weight="700" fill="#16a34a">Nu–R + LG⁻</text>
+<rect x="28" y="248" width="340" height="130" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="198" y="266" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">100% Walden Inversion (Umbrella Flip)</text>
+<text x="58" y="315" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">Nu⁻</text>
+<path d="M 74 311 L 106 311" stroke="#2563eb" stroke-width="2" stroke-dasharray="3,2" marker-end="url(#arr-blue)"/>
+<text x="122" y="315" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C</text>
+<line x1="126" y1="304" x2="138" y2="286" stroke="#0f172a" stroke-width="2"/>
+<line x1="126" y1="319" x2="138" y2="336" stroke="#0f172a" stroke-width="2"/>
+<line x1="131" y1="311" x2="160" y2="311" stroke="#dc2626" stroke-width="2.2"/>
+<text x="172" y="315" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">LG</text>
+<line x1="194" y1="311" x2="230" y2="311" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-ink)"/>
+<text x="252" y="315" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">Nu</text>
+<line x1="264" y1="311" x2="290" y2="311" stroke="#2563eb" stroke-width="2.2"/>
+<text x="300" y="315" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C</text>
+<line x1="296" y1="304" x2="284" y2="286" stroke="#0f172a" stroke-width="2"/>
+<line x1="296" y1="319" x2="284" y2="336" stroke="#0f172a" stroke-width="2"/>
+<text x="336" y="315" text-anchor="middle" font-size="11.5" font-weight="600" fill="#64748b">+ LG⁻</text>
+<text x="198" y="366" text-anchor="middle" font-size="10.5" fill="#475569">Rate = k[R–LG][Nu⁻] · Best for CH₃, 1° (and 2°)</text>
+<rect x="398" y="14" width="368" height="378" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="398" y="14" width="368" height="36" rx="10" fill="#7c3aed"/>
+<rect x="398" y="36" width="368" height="14" fill="#7c3aed"/>
+<text x="582" y="37" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Sₙ1: Two-Step Planar Carbocation Pathway</text>
+<line x1="440" y1="74" x2="440" y2="218" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="440" y1="218" x2="740" y2="218" stroke="#0f172a" stroke-width="1.6"/>
+<text x="420" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569" transform="rotate(-90 420 148)">Free Energy (G)</text>
+<text x="590" y="234" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">Reaction Coordinate</text>
+<polyline points="452.0,164.1 454.8,164.1 457.5,164.1 460.3,164.0 463.0,163.9 465.8,163.8 468.6,163.7 471.3,163.5 474.1,163.2 476.8,162.8 479.6,162.3 482.4,161.6 485.1,160.7 487.9,159.7 490.6,158.4 493.4,156.8 496.2,154.9 498.9,152.7 501.7,150.1 504.4,147.2 507.2,144.0 510.0,140.4 512.7,136.6 515.5,132.5 518.2,128.3 521.0,124.0 523.8,119.8 526.5,115.6 529.3,111.8 532.0,108.3 534.8,105.4 537.6,103.0 540.3,101.3 543.1,100.4 545.8,100.2 548.6,100.7 551.4,102.0 554.1,103.9 556.9,106.3 559.6,109.2 562.4,112.3 565.2,115.7 567.9,119.0 570.7,122.2 573.4,125.2 576.2,127.9 579.0,130.2 581.7,132.3 584.5,134.0 587.2,135.4 590.0,136.6 592.8,137.8 595.5,138.9 598.3,140.0 601.0,141.2 603.8,142.5 606.6,143.8 609.3,145.2 612.1,146.4 614.8,147.5 617.6,148.3 620.4,148.8 623.1,148.9 625.9,148.6 628.6,148.0 631.4,147.0 634.2,145.9 636.9,144.6 639.7,143.4 642.4,142.4 645.2,141.8 648.0,141.6 650.7,142.0 653.5,143.0 656.2,144.6 659.0,146.8 661.8,149.5 664.5,152.7 667.3,156.1 670.0,159.8 672.8,163.5 675.6,167.2 678.3,170.8 681.1,174.1 683.8,177.1 686.6,179.8 689.4,182.1 692.1,184.2 694.9,185.8 697.6,187.2 700.4,188.3 703.2,189.2 705.9,189.9 708.7,190.4 711.4,190.8 714.2,191.1 717.0,191.3 719.7,191.5 722.5,191.6 725.2,191.7 728.0,191.7" fill="none" stroke="#7c3aed" stroke-width="3.0"/>
+<text x="472" y="152" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">R–LG</text>
+<text x="540" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">TS1 (slow RDS)</text>
+<text x="598" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d97706">R⁺ (planar)</text>
+<text x="652" y="126" text-anchor="middle" font-size="10" font-weight="700" fill="#7c3aed">TS2 (fast)</text>
+<text x="708" y="182" text-anchor="middle" font-size="10.5" font-weight="700" fill="#16a34a">Nu–R</text>
+<rect x="412" y="248" width="340" height="130" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="582" y="266" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7c3aed">Flat Carbocation → ~50:50 Racemic Mixture</text>
+<ellipse cx="532" cy="294" rx="9" ry="16" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<ellipse cx="532" cy="334" rx="9" ry="16" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<circle cx="532" cy="314" r="10" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<text x="532" y="318" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d97706">C⁺</text>
+<text x="454" y="302" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">Nu (50%)</text>
+<line x1="484" y1="300" x2="516" y2="306" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+<text x="454" y="334" text-anchor="middle" font-size="11" font-weight="700" fill="#16a34a">Nu (50%)</text>
+<line x1="484" y1="330" x2="516" y2="322" stroke="#16a34a" stroke-width="2" marker-end="url(#arr-green)"/>
+<line x1="556" y1="314" x2="592" y2="314" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-ink)"/>
+<rect x="602" y="286" width="136" height="54" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="670" y="306" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">Retention + Inversion</text>
+<text x="670" y="324" text-anchor="middle" font-size="10.5" fill="#475569">(R) &amp; (S) enantiomers</text>
+<text x="582" y="366" text-anchor="middle" font-size="10.5" fill="#475569">Rate = k[R–LG] · Best for 3°, allylic, benzylic</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 385" width="760" height="385" style="background:#ffffff;font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;">
+<defs>
+<marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0f172a"/></marker>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#dc2626"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#16a34a"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#d97706"/></marker>
+<marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#475569"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7c3aed"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="385" fill="#ffffff"/>
+<rect x="14" y="14" width="446" height="358" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="237" y="38" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Carbonyl Derivative Reactivity Ladder</text>
+<text x="237" y="54" text-anchor="middle" font-size="10.5" fill="#64748b">Better leaving group (lower conjugate-acid pKₐ) = More reactive</text>
+<rect x="30" y="72" width="318" height="58" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="44" y="94" font-size="12.5" font-weight="700" fill="#dc2626">1. Acyl Chloride</text>
+<text x="336" y="94" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0f172a">R–COCl</text>
+<text x="44" y="115" font-size="11" fill="#475569">LG: Cl⁻  (pKₐ HCl = −7)</text>
+<rect x="30" y="144" width="318" height="58" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="44" y="166" font-size="12.5" font-weight="700" fill="#d97706">2. Acid Anhydride</text>
+<text x="336" y="166" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0f172a">R–CO–O–COR</text>
+<text x="44" y="187" font-size="11" fill="#475569">LG: RCOO⁻  (pKₐ ≈ 4.8)</text>
+<rect x="30" y="216" width="318" height="58" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="44" y="238" font-size="12.5" font-weight="700" fill="#2563eb">3. Ester / Carboxylic Acid</text>
+<text x="336" y="238" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0f172a">R–COOR' / R–COOH</text>
+<text x="44" y="259" font-size="11" fill="#475569">LG: RO⁻ / HO⁻  (pKₐ ≈ 16)</text>
+<rect x="30" y="288" width="318" height="58" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="44" y="310" font-size="12.5" font-weight="700" fill="#16a34a">4. Amide (most stable)</text>
+<text x="336" y="310" text-anchor="end" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0f172a">R–CONH₂</text>
+<text x="44" y="331" font-size="11" fill="#475569">LG: NH₂⁻  (pKₐ ≈ 38)</text>
+<line x1="378" y1="86" x2="378" y2="334" stroke="#16a34a" stroke-width="3.2" marker-end="url(#arr-green)"/>
+<text x="394" y="210" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16a34a" transform="rotate(90 394 210)">DOWNHILL = EASY (Direct reaction)</text>
+<line x1="432" y1="334" x2="432" y2="86" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,4" marker-end="url(#arr-red)"/>
+<text x="445" y="210" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626" transform="rotate(-90 445 210)">UPHILL = Needs activation (e.g., SOCl₂)</text>
+<rect x="476" y="14" width="270" height="358" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="476" y="14" width="270" height="36" rx="10" fill="#0f172a"/>
+<rect x="476" y="36" width="270" height="14" fill="#0f172a"/>
+<text x="611" y="37" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">Two-Step Acyl Substitution</text>
+<rect x="492" y="60" width="238" height="84" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.1"/>
+<text x="504" y="76" font-size="10.5" font-weight="700" fill="#2563eb">Step 1: Nucleophilic Addition</text>
+<text x="544" y="131" font-size="13" font-weight="700" fill="#0f172a">R</text>
+<line x1="558" y1="127" x2="578" y2="127" stroke="#0f172a" stroke-width="2"/>
+<text x="588" y="131" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C</text>
+<line x1="585" y1="118" x2="585" y2="103" stroke="#dc2626" stroke-width="2"/>
+<line x1="591" y1="118" x2="591" y2="103" stroke="#dc2626" stroke-width="2"/>
+<text x="588" y="99" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">O</text>
+<line x1="598" y1="127" x2="620" y2="127" stroke="#dc2626" stroke-width="2"/>
+<text x="632" y="131" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">LG</text>
+<text x="676" y="131" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">+ Nu⁻</text>
+<line x1="611" y1="147" x2="611" y2="167" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-ink)"/>
+<rect x="492" y="170" width="238" height="90" rx="8" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
+<text x="504" y="186" font-size="10.5" font-weight="700" fill="#d97706">Tetrahedral Intermediate (sp³)</text>
+<text x="544" y="240" font-size="13" font-weight="700" fill="#0f172a">R</text>
+<line x1="558" y1="236" x2="578" y2="236" stroke="#0f172a" stroke-width="2"/>
+<text x="588" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C</text>
+<line x1="588" y1="227" x2="588" y2="213" stroke="#dc2626" stroke-width="2"/>
+<text x="588" y="209" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">O⁻</text>
+<line x1="598" y1="233" x2="622" y2="223" stroke="#dc2626" stroke-width="2"/>
+<text x="634" y="226" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">LG</text>
+<line x1="598" y1="240" x2="622" y2="250" stroke="#2563eb" stroke-width="2"/>
+<text x="634" y="254" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">Nu</text>
+<text x="683" y="235" text-anchor="middle" font-size="10" fill="#475569">O⁻ collapses,</text>
+<text x="683" y="248" text-anchor="middle" font-size="10" fill="#475569">kicks out LG⁻</text>
+<line x1="611" y1="263" x2="611" y2="283" stroke="#0f172a" stroke-width="2" marker-end="url(#arr-ink)"/>
+<rect x="492" y="286" width="238" height="78" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.2"/>
+<text x="504" y="302" font-size="10.5" font-weight="700" fill="#16a34a">Step 2: Elimination → New Carbonyl</text>
+<text x="544" y="352" font-size="13" font-weight="700" fill="#0f172a">R</text>
+<line x1="558" y1="348" x2="578" y2="348" stroke="#0f172a" stroke-width="2"/>
+<text x="588" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C</text>
+<line x1="585" y1="339" x2="585" y2="325" stroke="#dc2626" stroke-width="2"/>
+<line x1="591" y1="339" x2="591" y2="325" stroke="#dc2626" stroke-width="2"/>
+<text x="588" y="321" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">O</text>
+<line x1="598" y1="348" x2="620" y2="348" stroke="#2563eb" stroke-width="2"/>
+<text x="632" y="352" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">Nu</text>
+<text x="676" y="352" text-anchor="middle" font-size="12" font-weight="600" fill="#64748b">+ LG⁻</text>
+</svg>

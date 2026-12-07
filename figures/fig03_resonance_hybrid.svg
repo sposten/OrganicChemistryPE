@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 355" width="760" height="355" style="background:#ffffff;font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;">
+<defs>
+<marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0f172a"/></marker>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#dc2626"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#16a34a"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#d97706"/></marker>
+<marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#475569"/></marker>
+<marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7c3aed"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="355" fill="#ffffff"/>
+<rect x="16" y="14" width="728" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="30" y="36" font-size="13" font-weight="700" fill="#0f172a">A. Carboxylate Anion (Why carboxylic acids are ~10¹¹× more acidic than alcohols)</text>
+<text x="48" y="109" font-size="14" font-weight="700" fill="#0f172a">R</text>
+<line x1="62" y1="104" x2="96" y2="104" stroke="#0f172a" stroke-width="2.2"/>
+<text x="105" y="109" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">C</text>
+<line x1="112" y1="97" x2="142" y2="77" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="116" y1="103" x2="146" y2="83" stroke="#dc2626" stroke-width="2.2"/>
+<text x="155" y="81" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">O</text>
+<line x1="113" y1="110" x2="144" y2="130" stroke="#0f172a" stroke-width="2.2"/>
+<text x="155" y="139" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">O</text>
+<circle cx="170" cy="126" r="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+<text x="170" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">−</text>
+<circle cx="151" cy="148" r="1.7" fill="#2563eb"/>
+<circle cx="159" cy="148" r="1.7" fill="#2563eb"/>
+<path d="M 146 146 Q 124 146 126 124" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+<path d="M 129 86 Q 134 60 151 66" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+<line x1="204" y1="104" x2="254" y2="104" stroke="#0f172a" stroke-width="2" marker-start="url(#arr-ink)" marker-end="url(#arr-ink)"/>
+<text x="229" y="94" text-anchor="middle" font-size="10.5" font-weight="600" fill="#64748b">Resonance</text>
+<text x="284" y="109" font-size="14" font-weight="700" fill="#0f172a">R</text>
+<line x1="298" y1="104" x2="332" y2="104" stroke="#0f172a" stroke-width="2.2"/>
+<text x="341" y="109" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">C</text>
+<line x1="349" y1="98" x2="380" y2="78" stroke="#0f172a" stroke-width="2.2"/>
+<text x="391" y="81" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">O</text>
+<circle cx="406" cy="69" r="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+<text x="406" y="73" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">−</text>
+<line x1="348" y1="111" x2="378" y2="131" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="352" y1="105" x2="382" y2="125" stroke="#dc2626" stroke-width="2.2"/>
+<text x="391" y="139" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">O</text>
+<text x="450" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="#16a34a">≡</text>
+<rect x="478" y="48" width="250" height="114" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+<text x="603" y="66" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16a34a">True Resonance Hybrid</text>
+<text x="502" y="109" font-size="14" font-weight="700" fill="#0f172a">R</text>
+<line x1="516" y1="104" x2="550" y2="104" stroke="#0f172a" stroke-width="2.2"/>
+<text x="559" y="109" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">C</text>
+<line x1="567" y1="98" x2="598" y2="78" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="571" y1="103" x2="602" y2="83" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,3"/>
+<line x1="567" y1="110" x2="598" y2="130" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="571" y1="105" x2="602" y2="125" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,3"/>
+<text x="609" y="81" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">O</text>
+<text x="609" y="139" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">O</text>
+<text x="640" y="81" font-size="11.5" font-weight="700" fill="#dc2626">δ− (½)</text>
+<text x="640" y="139" font-size="11.5" font-weight="700" fill="#dc2626">δ− (½)</text>
+<text x="603" y="153" text-anchor="middle" font-size="10.5" fill="#475569">Equal bond lengths (1.26 Å), shared charge</text>
+<rect x="16" y="190" width="728" height="150" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="30" y="212" font-size="13" font-weight="700" fill="#0f172a">B. Allylic Carbocation (Delocalizing a positive charge across two carbons)</text>
+<polyline points="54,292 102,264 150,292" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="59" y1="297" x2="102" y2="272" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="158" cy="280" r="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+<text x="158" y="284" text-anchor="middle" font-size="12" font-weight="700" fill="#d97706">+</text>
+<path d="M 80 274 Q 104 242 126 274" fill="none" stroke="#2563eb" stroke-width="1.9" marker-end="url(#arr-blue)"/>
+<text x="102" y="314" text-anchor="middle" font-size="10.5" fill="#475569">π electrons slide over</text>
+<line x1="204" y1="278" x2="254" y2="278" stroke="#0f172a" stroke-width="2" marker-start="url(#arr-ink)" marker-end="url(#arr-ink)"/>
+<polyline points="292,292 340,264 388,292" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="340" y1="272" x2="383" y2="297" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="284" cy="280" r="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+<text x="284" y="284" text-anchor="middle" font-size="12" font-weight="700" fill="#d97706">+</text>
+<text x="340" y="314" text-anchor="middle" font-size="10.5" fill="#475569">Atoms never move — only e⁻</text>
+<text x="450" y="284" text-anchor="middle" font-size="22" font-weight="700" fill="#7c3aed">≡</text>
+<rect x="478" y="224" width="250" height="104" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="603" y="243" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7c3aed">Delocalized Allylic Hybrid</text>
+<polyline points="545,294 603,264 661,294" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="550,299 603,272 656,299" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="5,3"/>
+<text x="530" y="286" text-anchor="middle" font-size="12" font-weight="700" fill="#d97706">δ+</text>
+<text x="676" y="286" text-anchor="middle" font-size="12" font-weight="700" fill="#d97706">δ+</text>
+<text x="603" y="319" text-anchor="middle" font-size="10.5" fill="#475569">Spreading charge = huge stability boost</text>
+</svg>
