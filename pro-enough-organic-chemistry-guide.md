@@ -1,6 +1,6 @@
 # The "Pro Enough" Guide to Organic Chemistry
 
-**By Sam Posten, ProEnough LLC** · [proenough.com](https://proenough.com/guides3/) · Edition 1.0 (December 2026) · Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+**By Sam Posten, ProEnough LLC** · [proenough.com](https://proenough.com) · Edition 1.0 (December 2026) · Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Welcome! Mention "organic chemistry" in a college hallway and half the room flinches. Generations of pre-med students, biology majors, and engineers have been told that organic chemistry—*orgo*, if you like short names—is a ruthless weed-out class built on memorizing 400 flashcards of mysterious hexagon doodles and exotic reagents at 2 a.m.
 
@@ -1247,7 +1247,7 @@ Real organic chemists treat spectra like forensic crime scenes. Never guess blin
     1. **IHD:** $(2(8) + 2 - 8)/2 = \mathbf{5}$! Whenever $\text{IHD} \ge 4$, suspect a **benzene ring** (4 IHD) + **one extra $\pi$ bond** (1 IHD).
     2. **NMR + MS confirm benzene:** Five aromatic protons ($\delta\ 7.5\text{--}8.0$, total **5H**) + MS peak at $m/z = 77$ proves a **monosubstituted benzene ring ($\ce{C6H5-}$)**!
     3. **Leftover atoms:** $\ce{C8H8O} - \ce{C6H5} = \ce{C2H3O}$ (with 1 remaining IHD). IR says conjugated carbonyl ($\ce{C=O}$), and the remaining NMR signal is a **3H singlet at $\delta\ 2.60\ \text{ppm}$** (a methyl next to $\ce{C=O}$!).
-    4. **Verdict:** **$\ce{C6H5-C(=O)-CH3}$ (acetophenone)**—a sweet cherry-almond aroma compound!
+    4. **Verdict:** **$\ce{C6H5-C(=O)-CH3}$ (acetophenone)**—a sweet, orange-blossom-scented fragrance ingredient!
 
 > **Try It Yourself (4 mins):** Crack **Mini-Mystery C** ($\ce{C3H6O}$):
 >
@@ -1739,4 +1739,4 @@ Organic chemistry only feels scary when you try to memorize it as 400 disconnect
 
 ---
 
-*© 2026 Sam Posten, ProEnough LLC. This guide is free to read, print, share, and adapt under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0): credit "Sam Posten, ProEnough LLC (proenough.com)" and share any adapted versions under the same license. Latest edition and source: [proenough.com/guides3](https://proenough.com/guides3/) · [github.com/sposten/OrganicChemistryPE](https://github.com/sposten/OrganicChemistryPE)*
+*© 2026 Sam Posten, ProEnough LLC. This guide is free to read, print, share, and adapt under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0): credit "Sam Posten, ProEnough LLC (proenough.com)" and share any adapted versions under the same license. Latest edition and source: [proenough.com/guides](https://proenough.com/guides/) · [github.com/sposten/OrganicChemistryPE](https://github.com/sposten/OrganicChemistryPE)*

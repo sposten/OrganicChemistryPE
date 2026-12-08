@@ -36,7 +36,11 @@ Rebuild the standalone HTML and PDF from the Markdown source:
 
 ## Read It Online
 
-The latest edition of Batch 3 guides is published free at **[proenough.com/guides3](https://proenough.com/guides3/)**.
+The latest edition of this guide, and the rest of the series, is free at **[proenough.com/guides](https://proenough.com/guides/)**.
+
+## Suggest a Change
+
+Corrections and improvements are welcome. [Open an issue](../../issues/new/choose) to flag a mistake, or send a pull request that edits `pro-enough-organic-chemistry-guide.md` (the HTML and PDF are rebuilt after merging). See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the details.
 
 ## License
 
